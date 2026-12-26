@@ -1,0 +1,7 @@
+myenv/
+.venv*/
+__pycache__/
+.idea/
+*.pyc
+*.log
+_github_upload/
